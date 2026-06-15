@@ -1,0 +1,36 @@
+.DS_Store
+.env
+.env.*
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Editor and office temporary files
+*~
+*.swp
+*.swo
+.~lock.*
+
+# Human-participant and raw recording data
+data/
+psychopy/data/
+psychopy/old_data/
+*.cnt
+*.trg
+*.fif
+*.edf
+*.bdf
+*.set
+*.psydat
+
+# Generated outputs
+calibration_results/
+modeling/calibration_results/
+modeling/figures/
+psychopy/figures/
+eeg/outputs*/
+
